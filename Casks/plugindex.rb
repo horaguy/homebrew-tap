@@ -1,6 +1,6 @@
 cask "plugindex" do
-  version "1.4.51"
-  sha256 "9fa7de974c9de69199a16f94b73787a3e050ffb9cc0449aa16a93d2f85871cab"
+  version "1.4.52"
+  sha256 "6546f3751e128176a437e2f71a012494736429b9913c1a8183a325eab21ccd7c"
 
   url "https://download.plugindex.app/mac-universal/Plugindex-#{version}-universal.dmg"
   name "Plugindex"
